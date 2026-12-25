@@ -1,5 +1,7 @@
 # On a contractivity question of Neri and Pinto for generalized Pólya urns
 
+Zenodo: [doi:10.5281/zenodo.24069922](https://doi.org/10.5281/zenodo.24069922) (all versions).
+
 Yitzchak Shmalo
 
 Paper: [paper/main.pdf](paper/main.pdf) (LaTeX source in `paper/main.tex`).
